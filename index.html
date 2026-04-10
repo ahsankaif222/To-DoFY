@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive To-Do App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="icon" href="favicon1.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="page-background">
+        <div class="container">
+            <header class="panel-header">
+                <div>
+                    <h1>To-Do <span>List</span></h1>
+                    <p class="subtitle">Add, edit, complete, and save tasks automatically.</p>
+                </div>
+                <div class="status-tags">
+                    <span id="task-count">0 tasks</span>
+                    <span id="completed-count">0 completed</span>
+                </div>
+            </header>
+
+            <div class="input-area">
+                <label class="sr-only" for="task-el">New task</label>
+                <input id="task-el" type="text" placeholder="Enter your task and press Add..." autocomplete="off">
+                <button id="add-btn" type="button">Add Item</button>
+            </div>
+
+            <div class="actions-row">
+                <div class="filters">
+                    <button type="button" class="filter-btn active" data-filter="all">All</button>
+                    <button type="button" class="filter-btn" data-filter="active">Active</button>
+                    <button type="button" class="filter-btn" data-filter="completed">Done</button>
+                </div>
+                <button id="clear-completed" class="secondary-btn" type="button">Clear Completed</button>
+            </div>
+
+            <div class="scroll-container">
+                <ul id="task-list" class="task-list"></ul>
+                <p id="empty-state" class="empty-state">No tasks yet. Add something to get started.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
